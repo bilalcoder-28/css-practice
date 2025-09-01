@@ -1,0 +1,32 @@
+@font-face {
+    font-family: 'abrilfatface-regular';
+
+    src: url('font/abrilfatface-regular.ttf');
+}
+
+.main {
+    background-color: #21639d;
+    color: lightblue;
+    text-transform: uppercase;
+    text-decoration: underline;
+    text-align: center;
+    font-size: 50px;
+    font-family: 'abrilfatface-regular';
+}
+
+.p1 {
+    font-style: italic;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-transform: uppercase;
+    text-align: justify;
+    text-decoration: wavy;
+    color: aqua;
+
+}
+
+.p2 {
+    color: blue;
+    font-weight: bolder;
+    letter-spacing: 20cqmax;
+    text-align: justify
+}
